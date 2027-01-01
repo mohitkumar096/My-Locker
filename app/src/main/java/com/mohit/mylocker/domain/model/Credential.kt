@@ -1,0 +1,11 @@
+package com.mohit.mylocker.domain.model
+
+data class Credential(
+    val id: Int = 0,
+    val label: String,
+    val username: String,
+    val password: String,
+    val isPinned: Boolean = false,
+    val colorHex: String = "#FFFFFF",
+    val createdAt: Long = System.currentTimeMillis()
+)
